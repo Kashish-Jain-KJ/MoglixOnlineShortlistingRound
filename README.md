@@ -129,7 +129,7 @@ Where **n** is the length of the input string.
 Clone the repository:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Kashish-Jain-KJ/MoglixOnlineShortlistingRound.git
 ```
 
 Navigate to the repository:
